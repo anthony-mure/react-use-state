@@ -1,3 +1,6 @@
+import { useState } from "react";
+
+
 const languages = [
   {
     id: 1,
@@ -34,6 +37,9 @@ const languages = [
 
 
 const Main = () => {
+
+  const [selectedLanguage, setSelectedLanguage] = useState(languages[0]);
+
   return (
     <main>
       <div className="container">
@@ -42,15 +48,15 @@ const Main = () => {
              {languages.map((language) =>{
               const { id, title, description } = language
               return(
-                <button className="btn btn-primary me-3">{title}</button>
+                <button className="btn btn-primary me-3" onClick={() => setSelectedLanguage(languages.find(language => language.id === id))}> {title} </button>
               )
              })}
           </div>
           <div className="col-12">
              <div className="card">
               <div className="card-body">
-                <h3>{languages[0].title }</h3>
-                <p>{languages[0].description }</p>
+                <h3>{selectedLanguage.title}</h3>
+                <p>{selectedLanguage.description}</p>
               </div>
              </div>
           </div>
