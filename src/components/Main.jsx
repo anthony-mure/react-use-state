@@ -5,13 +5,13 @@ const Main = () => {
     <main>
       <div className="container">
         <div className="row">
-          <div className="col-12">
-             <button className="active">HTML</button>
-             <button>CSS</button>
-             <button>JavaScript</button>
-             <button>Node.js</button>
-             <button>Express</button>
-             <button>ReactJS</button>
+          <div className="col-12 mb-5">
+             <button className="btn btn-primary me-3">HTML</button>
+             <button className="btn btn-primary me-3">CSS</button>
+             <button className="btn btn-primary me-3">JavaScript</button>
+             <button className="btn btn-primary me-3">Node.js</button>
+             <button className="btn btn-primary me-3">Express</button>
+             <button className="btn btn-primary me-3">ReactJS</button>
           </div>
           <div className="col-12">
              <div className="card">
